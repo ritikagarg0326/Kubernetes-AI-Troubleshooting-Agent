@@ -1,0 +1,13 @@
+streamlit
+transformers
+torch
+accelerate
+sentence-transformers
+langchain
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+chromadb
+kubernetes
+pypdf
