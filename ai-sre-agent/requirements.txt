@@ -1,0 +1,8 @@
+
+streamlit
+ollama
+langgraph
+langchain-ollama
+kubernetes
+python-dotenv
+pydantic
