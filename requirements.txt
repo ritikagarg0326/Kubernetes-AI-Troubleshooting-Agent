@@ -11,3 +11,9 @@ langchain-chroma
 chromadb
 kubernetes
 pypdf
+
+streamlit
+ollama
+kubernetes
+python-dotenv
+pydantic

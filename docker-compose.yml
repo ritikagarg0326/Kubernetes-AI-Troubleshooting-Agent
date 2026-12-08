@@ -1,0 +1,20 @@
+
+services:
+  ai-sre-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: ai-sre-agent
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      KUBECONFIG: /root/.kube/config
+      OLLAMA_HOST: http://host.docker.internal:11434
+
+    volumes:
+      - "${USERPROFILE}/.kube/config:/root/.kube/config:ro"
+
+    restart: unless-stopped
